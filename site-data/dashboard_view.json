@@ -2,7 +2,7 @@
   "date": "2026-12-03",
   "prev_date": "2026-12-02",
   "source": "yfinance（Yahoo）；黄金按 USD/CNY 换算为人民币/克",
-  "generated_at": "2026-12-03 21:04 UTC",
+  "generated_at": "2026-12-04 10:43 UTC",
   "regime": {
     "light": "🟢",
     "label": "进攻区 Risk-On",
@@ -40,13 +40,13 @@
       "vix": "17.2"
     },
     {
-      "date": "2026-07-24",
+      "date": "2026-07-23",
       "regime_label": "进攻区 Risk-On",
       "regime_light": "🟢",
       "T": "69",
       "R": "0",
       "breadth": "81.8%",
-      "vix": "18.6"
+      "vix": "18.7"
     }
   ],
   "explain": {
@@ -66,21 +66,22 @@
     ]
   },
   "breadth_pct": "72.7%",
-  "vix": "18.6",
+  "vix": "20.6",
   "risk_legend": "风险档位：🟢 R≤30 · 🟡 30–60 · 🔴 R≥60，以档位与触发条目为准",
   "markets": [
     {
       "ticker": "SPY",
       "name": "标普500",
       "T": "64",
-      "R": "20",
+      "R": "30",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
         "cls": "tag-good"
       },
       "risk_flags": [
-        "波动骤放"
+        "波动骤放",
+        "VIX>20"
       ],
       "status": {
         "label": "强势",
@@ -89,16 +90,16 @@
       },
       "dist200": "+1.0%",
       "dist200_good": true,
-      "price": "739.27",
+      "price": "739.18",
       "price_unit": "",
-      "chg": "+0.1%",
+      "chg": "+0.0%",
       "chg_good": true
     },
     {
       "ticker": "QQQ",
       "name": "纳指100",
       "T": "56",
-      "R": "60",
+      "R": "70",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -107,7 +108,8 @@
       "risk_flags": [
         "跌破200日均线",
         "自高点回撤 >10%",
-        "波动骤放"
+        "波动骤放",
+        "VIX>20"
       ],
       "status": {
         "label": "弱势防御",
@@ -125,7 +127,7 @@
       "ticker": "IWM",
       "name": "罗素2000",
       "T": "48",
-      "R": "60",
+      "R": "70",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -134,16 +136,17 @@
       "risk_flags": [
         "跌破200日均线",
         "死叉：50日<200日",
-        "波动骤放"
+        "波动骤放",
+        "VIX>20"
       ],
       "status": {
         "label": "弱势防御",
         "icon": "🔴",
         "cls": "tag-bad"
       },
-      "dist200": "-0.9%",
+      "dist200": "-0.8%",
       "dist200_good": false,
-      "price": "276.69",
+      "price": "276.71",
       "price_unit": "",
       "chg": "-0.1%",
       "chg_good": false
@@ -152,14 +155,15 @@
       "ticker": "DIA",
       "name": "道指",
       "T": "64",
-      "R": "20",
+      "R": "30",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
         "cls": "tag-good"
       },
       "risk_flags": [
-        "波动骤放"
+        "波动骤放",
+        "VIX>20"
       ],
       "status": {
         "label": "强势",
@@ -168,7 +172,7 @@
       },
       "dist200": "+1.3%",
       "dist200_good": true,
-      "price": "511.75",
+      "price": "511.73",
       "price_unit": "",
       "chg": "-0.2%",
       "chg_good": false
@@ -185,7 +189,7 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "182.50",
+      "price": "182.52",
       "price_unit": "",
       "chg": "-0.7%",
       "chg_good": false
@@ -200,7 +204,7 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "91.68",
+      "price": "91.70",
       "price_unit": "",
       "chg": "+0.0%",
       "chg_good": true
@@ -230,7 +234,7 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "62.82",
+      "price": "62.83",
       "price_unit": "",
       "chg": "-1.3%",
       "chg_good": false
@@ -245,7 +249,7 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "56.59",
+      "price": "56.60",
       "price_unit": "",
       "chg": "-1.1%",
       "chg_good": false
@@ -260,7 +264,7 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "120.75",
+      "price": "120.77",
       "price_unit": "",
       "chg": "-0.5%",
       "chg_good": false
@@ -275,7 +279,7 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "44.64",
+      "price": "44.65",
       "price_unit": "",
       "chg": "+0.3%",
       "chg_good": true
@@ -290,9 +294,9 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "43.91",
+      "price": "43.89",
       "price_unit": "",
-      "chg": "+0.3%",
+      "chg": "+0.2%",
       "chg_good": true
     },
     {
@@ -379,7 +383,7 @@
         "label": "下行",
         "cls": "tag-bad"
       },
-      "price": "342.70",
+      "price": "342.82",
       "price_unit": "",
       "chg": "+2.2%",
       "chg_good": true
@@ -393,7 +397,7 @@
         "label": "下行",
         "cls": "tag-bad"
       },
-      "price": "29.95",
+      "price": "29.96",
       "price_unit": "",
       "chg": "-0.8%",
       "chg_good": false
@@ -432,21 +436,21 @@
       "ticker": "GC=F",
       "name": "黄金",
       "link": "t/GC_F.html",
-      "price": "806.50",
+      "price": "785.53",
       "price_unit": "元/克",
-      "chg": "+2.3%",
-      "chg_good": true,
+      "chg": "-2.7%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-17.4%",
+      "ytd": "-19.6%",
       "ytd_good": false,
-      "mom": "-12.2%",
+      "mom": "-9.2%",
       "mom_good": false,
-      "dist_high": "-32.2%",
+      "dist_high": "-33.9%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -807,9 +811,9 @@
       "ticker": "1810.HK",
       "name": "小米集团",
       "link": "t/1810_HK.html",
-      "price": "24.92",
+      "price": "24.02",
       "price_unit": "",
-      "chg": "-2.9%",
+      "chg": "-1.7%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -817,11 +821,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-36.4%",
+      "ytd": "-38.7%",
       "ytd_good": false,
-      "mom": "-26.0%",
+      "mom": "-21.9%",
       "mom_good": false,
-      "dist_high": "-42.0%",
+      "dist_high": "-44.1%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -844,9 +848,9 @@
       "ticker": "159605.SZ",
       "name": "159605",
       "link": "t/159605_SZ.html",
-      "price": "0.67",
+      "price": "0.65",
       "price_unit": "",
-      "chg": "-0.6%",
+      "chg": "-2.2%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -854,11 +858,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-37.8%",
+      "ytd": "-39.7%",
       "ytd_good": false,
-      "mom": "-35.4%",
+      "mom": "-29.0%",
       "mom_good": false,
-      "dist_high": "-41.2%",
+      "dist_high": "-43.0%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -875,21 +879,21 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "link": "t/005930_KS.html",
-      "price": "195,500.00",
+      "price": "188,800.00",
       "price_unit": "",
-      "chg": "+1.2%",
-      "chg_good": true,
+      "chg": "-6.1%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+66.4%",
+      "ytd": "+60.7%",
       "ytd_good": true,
-      "mom": "+123.8%",
+      "mom": "+113.7%",
       "mom_good": true,
-      "dist_high": "-45.1%",
+      "dist_high": "-47.0%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -912,21 +916,21 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "link": "t/000660_KS.html",
-      "price": "1,291,000.00",
+      "price": "1,253,000.00",
       "price_unit": "",
-      "chg": "+2.5%",
-      "chg_good": true,
+      "chg": "-6.3%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+102.6%",
+      "ytd": "+96.6%",
       "ytd_good": true,
-      "mom": "+145.6%",
+      "mom": "+143.8%",
       "mom_good": true,
-      "dist_high": "-54.9%",
+      "dist_high": "-56.2%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -949,52 +953,58 @@
       "ticker": "562590.SS",
       "name": "半导体设备ETF",
       "link": "t/562590_SS.html",
-      "price": "0.83",
+      "price": "0.81",
       "price_unit": "",
-      "chg": "+2.3%",
-      "chg_good": true,
-      "tone": "warn",
+      "chg": "-1.8%",
+      "chg_good": false,
+      "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+32.5%",
+      "ytd": "+29.6%",
       "ytd_good": true,
-      "mom": "+4.3%",
+      "mom": "+29.8%",
       "mom_good": true,
-      "dist_high": "-77.5%",
+      "dist_high": "-78.0%",
       "risk": {
-        "label": "中风险",
-        "icon": "🟡",
-        "cls": "tag-warn"
+        "label": "高风险",
+        "icon": "🔴",
+        "cls": "tag-bad"
       },
       "risk_flags": [
         "跌破200日均线",
         "死叉：50日<200日",
-        "自高点回撤 >10%"
+        "自高点回撤 >10%",
+        "自高点回撤 >20%"
       ],
-      "hints": []
+      "hints": [
+        {
+          "title": "深度回撤>20%",
+          "is_risk": true
+        }
+      ]
     },
     {
       "ticker": "^N225",
       "name": "日经225",
       "link": "t/_N225.html",
-      "price": "60,632.73",
+      "price": "59,944.73",
       "price_unit": "",
-      "chg": "+0.5%",
-      "chg_good": true,
+      "chg": "-2.7%",
+      "chg_good": false,
       "tone": "warn",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+20.4%",
+      "ytd": "+19.1%",
       "ytd_good": true,
-      "mom": "+25.8%",
+      "mom": "+28.1%",
       "mom_good": true,
-      "dist_high": "-16.2%",
+      "dist_high": "-17.2%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -1015,7 +1025,7 @@
       "ticker": "DBC",
       "name": "商品",
       "title": "跌破200日均线",
-      "detail": "收盘29.95 由上转下跌破200日均线29.96，最重要的风险信号",
+      "detail": "收盘29.96 由上转下跌破200日均线29.96，最重要的风险信号",
       "severity": 10
     },
     {
@@ -1075,7 +1085,7 @@
       "ticker": "1810.HK",
       "name": "小米集团",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤20.4%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤23.3%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1085,7 +1095,7 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤30.3%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤32.7%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1095,7 +1105,17 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤29.6%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤31.6%，深度回撤、风险偏高",
+      "severity": 6
+    },
+    {
+      "is_risk": true,
+      "icon": "⚠️",
+      "kind_label": "风险",
+      "ticker": "562590.SS",
+      "name": "半导体设备ETF",
+      "title": "深度回撤>20%",
+      "detail": "较60日高点回撤21.3%，深度回撤、风险偏高",
       "severity": 6
     },
     {
