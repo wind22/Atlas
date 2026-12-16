@@ -918,6 +918,15 @@
     "vix": 23.25
   },
   {
+    "date": "2026-12-14",
+    "regime": "caution",
+    "raw_regime": "risk_off",
+    "T_spy": 40.13636363636364,
+    "R_spy": 85.0,
+    "breadth_pct": 0.36363636363636365,
+    "vix": 24.260000228881836
+  },
+  {
     "date": "2026-12-15",
     "regime": "caution",
     "raw_regime": "risk_off",
