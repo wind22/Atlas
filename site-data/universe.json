@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18 00:53 UTC",
+  "generated_at": "2026-12-19 00:46 UTC",
   "benchmark": "SPY",
   "vix": "^VIX",
   "layers": {
