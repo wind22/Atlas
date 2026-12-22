@@ -952,5 +952,14 @@
     "R_spy": 45.0,
     "breadth_pct": 0.6363636363636364,
     "vix": 17.389999389648438
+  },
+  {
+    "date": "2026-12-21",
+    "regime": "caution",
+    "raw_regime": "caution",
+    "T_spy": 62.0,
+    "R_spy": 45.0,
+    "breadth_pct": 0.6363636363636364,
+    "vix": 17.0
   }
 ]

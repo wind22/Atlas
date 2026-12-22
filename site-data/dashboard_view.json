@@ -1,29 +1,35 @@
 {
-  "date": "2026-12-18",
-  "prev_date": "2026-12-17",
+  "date": "2026-12-21",
+  "prev_date": "2026-12-18",
   "source": "yfinance（Yahoo）；黄金按 USD/CNY 换算为人民币/克",
-  "generated_at": "2026-12-19 00:46 UTC",
+  "generated_at": "2026-12-22 02:46 UTC",
   "regime": {
     "light": "🟡",
     "label": "警戒区 Caution",
     "stance": "减少新增仓位，收紧止损，只留最强标的",
-    "reason": "🟡 警戒区 Caution（较昨日：🔴→🟡）",
-    "changed": true,
+    "reason": "🟡 警戒区 Caution",
+    "changed": false,
     "cls": "regime-caution",
-    "prev": {
-      "light": "🔴",
-      "label": "防御区 Risk-Off"
-    }
+    "prev": null
   },
   "state": {
     "current_regime": "caution",
-    "days_in_regime": 1,
+    "days_in_regime": 2,
     "previous_regime": "risk_off",
     "last_transition_date": "2026-12-18",
     "transition_reason": "🟡 警戒区 Caution（较昨日：🔴→🟡）"
   },
   "prev_regime_label": "防御区 Risk-Off",
   "similar": [
+    {
+      "date": "2026-11-16",
+      "regime_label": "进攻区 Risk-On",
+      "regime_light": "🟢",
+      "T": "63",
+      "R": "30",
+      "breadth": "72.7%",
+      "vix": "22.9"
+    },
     {
       "date": "2026-11-05",
       "regime_label": "进攻区 Risk-On",
@@ -41,44 +47,34 @@
       "R": "20",
       "breadth": "63.6%",
       "vix": "17.5"
-    },
-    {
-      "date": "2026-11-11",
-      "regime_label": "进攻区 Risk-On",
-      "regime_light": "🟢",
-      "T": "69",
-      "R": "20",
-      "breadth": "72.7%",
-      "vix": "18.7"
     }
   ],
   "explain": {
     "headline": "趋势仍在，但风险升高，收紧仓位",
     "top_risks": [
+      "美光：跌破200日均线",
       "英伟达：深度回撤>20%",
-      "谷歌：深度回撤>20%",
       "AMD：深度回撤>20%"
     ],
     "top_opportunities": [
-      "能源：重新站上200日均线",
-      "微软：重新站上200日均线",
-      "特斯拉：重新站上200日均线"
+      "拼多多：重新站上200日均线",
+      "纳指100：多资产切换 Risk-On（股↑债↓金↓）"
     ],
     "delta_from_yesterday": [
-      "市场制度：防御区 Risk-Off → 警戒区 Caution",
-      "新增机会：能源：重新站上200日均线",
-      "新增机会：微软：重新站上200日均线",
-      "新增机会：特斯拉：重新站上200日均线"
+      "新增风险：美光：跌破200日均线",
+      "新增风险：美元：波动率突破近一年上沿",
+      "新增机会：拼多多：重新站上200日均线",
+      "新增机会：纳指100：多资产切换 Risk-On（股↑债↓金↓）"
     ]
   },
   "breadth_pct": "63.6%",
-  "vix": "17.4",
+  "vix": "17",
   "risk_legend": "风险档位：🟢 R≤30 · 🟡 30–60 · 🔴 R≥60，以档位与触发条目为准",
   "markets": [
     {
       "ticker": "SPY",
       "name": "标普500",
-      "T": "56",
+      "T": "62",
       "R": "45",
       "risk": {
         "label": "中风险",
@@ -94,17 +90,17 @@
         "icon": "🟡",
         "cls": "tag-warn"
       },
-      "dist200": "-0.9%",
+      "dist200": "-0.1%",
       "dist200_good": false,
-      "price": "727.39",
+      "price": "731.48",
       "price_unit": "",
-      "chg": "+1.1%",
+      "chg": "+0.6%",
       "chg_good": true
     },
     {
       "ticker": "QQQ",
       "name": "纳指100",
-      "T": "40",
+      "T": "48",
       "R": "75",
       "risk": {
         "label": "高风险",
@@ -122,17 +118,17 @@
         "icon": "🔴",
         "cls": "tag-bad"
       },
-      "dist200": "-1.2%",
+      "dist200": "-1.1%",
       "dist200_good": false,
-      "price": "677.90",
+      "price": "677.99",
       "price_unit": "",
-      "chg": "+1.6%",
+      "chg": "+0.2%",
       "chg_good": true
     },
     {
       "ticker": "IWM",
       "name": "罗素2000",
-      "T": "41",
+      "T": "48",
       "R": "40",
       "risk": {
         "label": "中风险",
@@ -148,17 +144,17 @@
         "icon": "🟡",
         "cls": "tag-warn"
       },
-      "dist200": "-4.1%",
+      "dist200": "-3.9%",
       "dist200_good": false,
-      "price": "266.81",
+      "price": "267.59",
       "price_unit": "",
-      "chg": "+0.7%",
+      "chg": "+0.3%",
       "chg_good": true
     },
     {
       "ticker": "DIA",
       "name": "道指",
-      "T": "57",
+      "T": "49",
       "R": "45",
       "risk": {
         "label": "中风险",
@@ -174,11 +170,11 @@
         "icon": "🟡",
         "cls": "tag-warn"
       },
-      "dist200": "-2.1%",
+      "dist200": "-1.5%",
       "dist200_good": false,
-      "price": "495.34",
+      "price": "497.38",
       "price_unit": "",
-      "chg": "+1.0%",
+      "chg": "+0.4%",
       "chg_good": true
     }
   ],
@@ -193,24 +189,9 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "44.30",
+      "price": "43.94",
       "price_unit": "",
       "chg": "+0.2%",
-      "chg_good": true
-    },
-    {
-      "ticker": "XLE",
-      "name": "能源",
-      "T": "79",
-      "style": "background:rgb(102,168,77);color:#ffffff;",
-      "status": {
-        "label": "强势",
-        "icon": "🟢",
-        "cls": "tag-good"
-      },
-      "price": "60.05",
-      "price_unit": "",
-      "chg": "+2.3%",
       "chg_good": true
     },
     {
@@ -223,10 +204,10 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "89.14",
+      "price": "87.26",
       "price_unit": "",
-      "chg": "+1.3%",
-      "chg_good": true
+      "chg": "-1.1%",
+      "chg_good": false
     },
     {
       "ticker": "XLY",
@@ -238,9 +219,9 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "117.67",
+      "price": "117.54",
       "price_unit": "",
-      "chg": "+2.0%",
+      "chg": "+0.1%",
       "chg_good": true
     },
     {
@@ -253,9 +234,24 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "54.91",
+      "price": "54.95",
       "price_unit": "",
-      "chg": "+1.2%",
+      "chg": "+0.5%",
+      "chg_good": true
+    },
+    {
+      "ticker": "XLE",
+      "name": "能源",
+      "T": "71",
+      "style": "background:rgb(124,175,73);color:#ffffff;",
+      "status": {
+        "label": "强势",
+        "icon": "🟢",
+        "cls": "tag-good"
+      },
+      "price": "60.55",
+      "price_unit": "",
+      "chg": "+1.5%",
       "chg_good": true
     },
     {
@@ -268,9 +264,9 @@
         "icon": "🟢",
         "cls": "tag-good"
       },
-      "price": "178.04",
+      "price": "178.06",
       "price_unit": "",
-      "chg": "+0.1%",
+      "chg": "+0.4%",
       "chg_good": true
     },
     {
@@ -279,13 +275,13 @@
       "T": "66",
       "style": "background:rgb(137,179,71);color:#14181f;",
       "status": {
-        "label": "警戒",
-        "icon": "🟡",
-        "cls": "tag-warn"
+        "label": "强势",
+        "icon": "🟢",
+        "cls": "tag-good"
       },
-      "price": "113.99",
+      "price": "115.23",
       "price_unit": "",
-      "chg": "+2.6%",
+      "chg": "+1.4%",
       "chg_good": true
     },
     {
@@ -298,9 +294,39 @@
         "icon": "🟡",
         "cls": "tag-warn"
       },
-      "price": "48.96",
+      "price": "48.85",
       "price_unit": "",
-      "chg": "+1.0%",
+      "chg": "+0.6%",
+      "chg_good": true
+    },
+    {
+      "ticker": "XLI",
+      "name": "工业",
+      "T": "48",
+      "style": "background:rgb(221,169,59);color:#14181f;",
+      "status": {
+        "label": "警戒",
+        "icon": "🟡",
+        "cls": "tag-warn"
+      },
+      "price": "166.75",
+      "price_unit": "",
+      "chg": "+0.8%",
+      "chg_good": true
+    },
+    {
+      "ticker": "XLU",
+      "name": "公用",
+      "T": "41",
+      "style": "background:rgb(217,137,57);color:#ffffff;",
+      "status": {
+        "label": "警戒",
+        "icon": "🟡",
+        "cls": "tag-warn"
+      },
+      "price": "42.84",
+      "price_unit": "",
+      "chg": "+0.5%",
       "chg_good": true
     },
     {
@@ -313,39 +339,9 @@
         "icon": "🔴",
         "cls": "tag-bad"
       },
-      "price": "168.27",
+      "price": "168.59",
       "price_unit": "",
-      "chg": "+1.7%",
-      "chg_good": true
-    },
-    {
-      "ticker": "XLI",
-      "name": "工业",
-      "T": "33",
-      "style": "background:rgb(213,107,55);color:#ffffff;",
-      "status": {
-        "label": "弱势防御",
-        "icon": "🔴",
-        "cls": "tag-bad"
-      },
-      "price": "165.98",
-      "price_unit": "",
-      "chg": "+1.4%",
-      "chg_good": true
-    },
-    {
-      "ticker": "XLU",
-      "name": "公用",
-      "T": "33",
-      "style": "background:rgb(213,107,55);color:#ffffff;",
-      "status": {
-        "label": "弱势防御",
-        "icon": "🔴",
-        "cls": "tag-bad"
-      },
-      "price": "42.97",
-      "price_unit": "",
-      "chg": "+0.6%",
+      "chg": "+0.3%",
       "chg_good": true
     }
   ],
@@ -359,9 +355,9 @@
         "label": "下行",
         "cls": "tag-bad"
       },
-      "price": "80.34",
+      "price": "79.98",
       "price_unit": "",
-      "chg": "-0.3%",
+      "chg": "-0.4%",
       "chg_good": false
     },
     {
@@ -373,9 +369,9 @@
         "label": "上行",
         "cls": "tag-good"
       },
-      "price": "90.95",
+      "price": "90.72",
       "price_unit": "",
-      "chg": "-0.2%",
+      "chg": "-0.3%",
       "chg_good": false
     },
     {
@@ -387,9 +383,9 @@
         "label": "下行",
         "cls": "tag-bad"
       },
-      "price": "333.99",
+      "price": "331.29",
       "price_unit": "",
-      "chg": "-1.5%",
+      "chg": "-0.8%",
       "chg_good": false
     },
     {
@@ -401,38 +397,38 @@
         "label": "下行",
         "cls": "tag-bad"
       },
-      "price": "29.17",
+      "price": "28.46",
       "price_unit": "",
-      "chg": "-0.1%",
+      "chg": "-2.4%",
       "chg_good": false
     },
     {
       "ticker": "UUP",
       "name": "美元",
-      "T": "100",
+      "T": "93",
       "arrow": {
         "icon": "↑",
         "label": "上行",
         "cls": "tag-good"
       },
-      "price": "30.49",
+      "price": "29.69",
       "price_unit": "",
-      "chg": "+0.5%",
-      "chg_good": true
+      "chg": "-2.6%",
+      "chg_good": false
     },
     {
       "ticker": "HYG",
       "name": "高收益债",
-      "T": "46",
+      "T": "54",
       "arrow": {
-        "icon": "↓",
-        "label": "下行",
-        "cls": "tag-bad"
+        "icon": "↑",
+        "label": "上行",
+        "cls": "tag-good"
       },
-      "price": "76.04",
+      "price": "76.16",
       "price_unit": "",
-      "chg": "-0.3%",
-      "chg_good": false
+      "chg": "+0.2%",
+      "chg_good": true
     }
   ],
   "stocks": [
@@ -440,9 +436,9 @@
       "ticker": "GC=F",
       "name": "黄金",
       "link": "t/GC_F.html",
-      "price": "792.27",
+      "price": "783.21",
       "price_unit": "元/克",
-      "chg": "-1.7%",
+      "chg": "-1.2%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -450,11 +446,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-18.9%",
+      "ytd": "-19.8%",
       "ytd_good": false,
-      "mom": "-19.0%",
+      "mom": "-20.1%",
       "mom_good": false,
-      "dist_high": "-33.4%",
+      "dist_high": "-34.1%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -471,9 +467,9 @@
       "ticker": "AAPL",
       "name": "苹果",
       "link": "t/AAPL.html",
-      "price": "337.76",
+      "price": "342.01",
       "price_unit": "",
-      "chg": "+2.7%",
+      "chg": "+1.3%",
       "chg_good": true,
       "tone": "good",
       "trend": {
@@ -481,11 +477,11 @@
         "icon": "◆",
         "cls": "tag-warn"
       },
-      "ytd": "+24.7%",
+      "ytd": "+26.2%",
       "ytd_good": true,
-      "mom": "+30.1%",
+      "mom": "+28.7%",
       "mom_good": true,
-      "dist_high": "-5.8%",
+      "dist_high": "-4.6%",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
@@ -498,9 +494,9 @@
       "ticker": "MSFT",
       "name": "微软",
       "link": "t/MSFT.html",
-      "price": "452.15",
+      "price": "458.76",
       "price_unit": "",
-      "chg": "+2.9%",
+      "chg": "+1.5%",
       "chg_good": true,
       "tone": "good",
       "trend": {
@@ -508,11 +504,11 @@
         "icon": "◆",
         "cls": "tag-warn"
       },
-      "ytd": "-5.7%",
+      "ytd": "-4.4%",
       "ytd_good": false,
-      "mom": "+7.4%",
+      "mom": "+3.8%",
       "mom_good": true,
-      "dist_high": "-18.5%",
+      "dist_high": "-17.3%",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
@@ -521,20 +517,15 @@
       "risk_flags": [
         "自高点回撤 >10%"
       ],
-      "hints": [
-        {
-          "title": "重新站上200日均线",
-          "is_risk": false
-        }
-      ]
+      "hints": []
     },
     {
       "ticker": "NVDA",
       "name": "英伟达",
       "link": "t/NVDA.html",
-      "price": "141.22",
+      "price": "141.44",
       "price_unit": "",
-      "chg": "+2.5%",
+      "chg": "+0.2%",
       "chg_good": true,
       "tone": "bad",
       "trend": {
@@ -542,11 +533,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-24.0%",
+      "ytd": "-23.9%",
       "ytd_good": false,
-      "mom": "-11.5%",
+      "mom": "-16.0%",
       "mom_good": false,
-      "dist_high": "-40.9%",
+      "dist_high": "-40.8%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -574,9 +565,9 @@
       "ticker": "GOOG",
       "name": "谷歌",
       "link": "t/GOOG.html",
-      "price": "278.61",
+      "price": "285.87",
       "price_unit": "",
-      "chg": "+1.2%",
+      "chg": "+2.6%",
       "chg_good": true,
       "tone": "bad",
       "trend": {
@@ -584,36 +575,30 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-11.0%",
+      "ytd": "-8.7%",
       "ytd_good": false,
-      "mom": "-6.1%",
+      "mom": "-10.6%",
       "mom_good": false,
-      "dist_high": "-30.0%",
+      "dist_high": "-28.2%",
       "risk": {
-        "label": "高风险",
-        "icon": "🔴",
-        "cls": "tag-bad"
+        "label": "中风险",
+        "icon": "🟡",
+        "cls": "tag-warn"
       },
       "risk_flags": [
         "跌破200日均线",
         "死叉：50日<200日",
-        "自高点回撤 >10%",
-        "自高点回撤 >20%"
+        "自高点回撤 >10%"
       ],
-      "hints": [
-        {
-          "title": "深度回撤>20%",
-          "is_risk": true
-        }
-      ]
+      "hints": []
     },
     {
       "ticker": "META",
       "name": "Meta",
       "link": "t/META.html",
-      "price": "712.46",
+      "price": "722.49",
       "price_unit": "",
-      "chg": "+1.2%",
+      "chg": "+1.4%",
       "chg_good": true,
       "tone": "good",
       "trend": {
@@ -621,11 +606,11 @@
         "icon": "▲",
         "cls": "tag-good"
       },
-      "ytd": "+8.3%",
+      "ytd": "+9.8%",
       "ytd_good": true,
-      "mom": "-4.9%",
+      "mom": "-10.0%",
       "mom_good": false,
-      "dist_high": "-8.3%",
+      "dist_high": "-7.0%",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
@@ -638,21 +623,21 @@
       "ticker": "AMD",
       "name": "AMD",
       "link": "t/AMD.html",
-      "price": "512.84",
+      "price": "504.94",
       "price_unit": "",
-      "chg": "+1.1%",
-      "chg_good": true,
+      "chg": "-1.5%",
+      "chg_good": false,
       "tone": "good",
       "trend": {
         "label": "多头",
         "icon": "▲",
         "cls": "tag-good"
       },
-      "ytd": "+139.5%",
+      "ytd": "+135.8%",
       "ytd_good": true,
-      "mom": "+167.6%",
+      "mom": "+143.3%",
       "mom_good": true,
-      "dist_high": "-21.0%",
+      "dist_high": "-22.2%",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
@@ -673,89 +658,82 @@
       "ticker": "TSLA",
       "name": "特斯拉",
       "link": "t/TSLA.html",
-      "price": "393.33",
+      "price": "391.54",
       "price_unit": "",
-      "chg": "+4.6%",
-      "chg_good": true,
-      "tone": "warn",
+      "chg": "-0.5%",
+      "chg_good": false,
+      "tone": "good",
       "trend": {
         "label": "多头",
         "icon": "▲",
         "cls": "tag-good"
       },
-      "ytd": "-12.5%",
+      "ytd": "-12.9%",
       "ytd_good": false,
-      "mom": "-17.9%",
+      "mom": "-22.5%",
       "mom_good": false,
-      "dist_high": "-19.5%",
+      "dist_high": "-19.9%",
+      "risk": {
+        "label": "低风险",
+        "icon": "🟢",
+        "cls": "tag-good"
+      },
+      "risk_flags": [],
+      "hints": []
+    },
+    {
+      "ticker": "PDD",
+      "name": "拼多多",
+      "link": "t/PDD.html",
+      "price": "87.74",
+      "price_unit": "",
+      "chg": "+0.3%",
+      "chg_good": true,
+      "tone": "good",
+      "trend": {
+        "label": "震荡",
+        "icon": "◆",
+        "cls": "tag-warn"
+      },
+      "ytd": "-22.6%",
+      "ytd_good": false,
+      "mom": "-18.7%",
+      "mom_good": false,
+      "dist_high": "-28.5%",
       "risk": {
         "label": "低风险",
         "icon": "🟢",
         "cls": "tag-good"
       },
       "risk_flags": [
-        "波动骤放"
+        "死叉：50日<200日"
       ],
       "hints": [
         {
           "title": "重新站上200日均线",
           "is_risk": false
-        },
-        {
-          "title": "波动率突破近一年上沿",
-          "is_risk": true
         }
       ]
-    },
-    {
-      "ticker": "PDD",
-      "name": "拼多多",
-      "link": "t/PDD.html",
-      "price": "87.51",
-      "price_unit": "",
-      "chg": "+1.4%",
-      "chg_good": true,
-      "tone": "warn",
-      "trend": {
-        "label": "空头破位",
-        "icon": "▼",
-        "cls": "tag-bad"
-      },
-      "ytd": "-22.8%",
-      "ytd_good": false,
-      "mom": "-26.2%",
-      "mom_good": false,
-      "dist_high": "-28.7%",
-      "risk": {
-        "label": "中风险",
-        "icon": "🟡",
-        "cls": "tag-warn"
-      },
-      "risk_flags": [
-        "跌破200日均线",
-        "死叉：50日<200日"
-      ],
-      "hints": []
     },
     {
       "ticker": "CLSK",
       "name": "CleanSpark",
       "link": "t/CLSK.html",
-      "price": "5.50",
+      "price": "5.11",
       "price_unit": "",
-      "chg": "+8.4%",
-      "chg_good": true,
+      "chg": "-7.1%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-45.7%",
+      "ytd": "-49.5%",
       "ytd_good": false,
-      "mom": "-45.9%",
+      "mom": "-47.9%",
       "mom_good": false,
-      "dist_high": "-70.8%",
+      "dist_high": "-72.8%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -778,39 +756,39 @@
       "ticker": "MU",
       "name": "美光",
       "link": "t/MU.html",
-      "price": "806.37",
+      "price": "800.00",
       "price_unit": "",
-      "chg": "-6.2%",
+      "chg": "-0.8%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
-        "label": "震荡",
-        "icon": "◆",
-        "cls": "tag-warn"
+        "label": "空头破位",
+        "icon": "▼",
+        "cls": "tag-bad"
       },
-      "ytd": "+182.7%",
+      "ytd": "+180.5%",
       "ytd_good": true,
-      "mom": "+213.1%",
+      "mom": "+178.1%",
       "mom_good": true,
-      "dist_high": "-33.5%",
+      "dist_high": "-34.1%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
         "cls": "tag-bad"
       },
       "risk_flags": [
+        "跌破200日均线",
         "死叉：50日<200日",
         "自高点回撤 >10%",
-        "自高点回撤 >20%",
-        "波动骤放"
+        "自高点回撤 >20%"
       ],
       "hints": [
         {
-          "title": "深度回撤>20%",
+          "title": "跌破200日均线",
           "is_risk": true
         },
         {
-          "title": "波动率突破近一年上沿",
+          "title": "深度回撤>20%",
           "is_risk": true
         }
       ]
@@ -819,9 +797,9 @@
       "ticker": "1810.HK",
       "name": "小米集团",
       "link": "t/1810_HK.html",
-      "price": "24.22",
+      "price": "24.72",
       "price_unit": "",
-      "chg": "+0.2%",
+      "chg": "+0.1%",
       "chg_good": true,
       "tone": "bad",
       "trend": {
@@ -829,11 +807,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-38.2%",
+      "ytd": "-36.9%",
       "ytd_good": false,
-      "mom": "-31.7%",
+      "mom": "-35.9%",
       "mom_good": false,
-      "dist_high": "-43.6%",
+      "dist_high": "-40.9%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -856,21 +834,21 @@
       "ticker": "159605.SZ",
       "name": "159605",
       "link": "t/159605_SZ.html",
-      "price": "0.67",
+      "price": "0.68",
       "price_unit": "",
-      "chg": "-0.1%",
-      "chg_good": false,
+      "chg": "+1.0%",
+      "chg_good": true,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-37.7%",
+      "ytd": "-37.1%",
       "ytd_good": false,
-      "mom": "-37.1%",
+      "mom": "-39.4%",
       "mom_good": false,
-      "dist_high": "-41.1%",
+      "dist_high": "-40.5%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -887,9 +865,9 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "link": "t/005930_KS.html",
-      "price": "178,100.00",
+      "price": "180,300.00",
       "price_unit": "",
-      "chg": "-0.5%",
+      "chg": "-2.9%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -897,11 +875,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+51.6%",
+      "ytd": "+53.5%",
       "ytd_good": true,
-      "mom": "+84.4%",
+      "mom": "+68.5%",
       "mom_good": true,
-      "dist_high": "-50.0%",
+      "dist_high": "-49.3%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -924,21 +902,21 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "link": "t/000660_KS.html",
-      "price": "1,225,000.00",
+      "price": "1,192,000.00",
       "price_unit": "",
-      "chg": "+0.1%",
-      "chg_good": true,
+      "chg": "-4.4%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+92.2%",
+      "ytd": "+87.1%",
       "ytd_good": true,
-      "mom": "+105.5%",
+      "mom": "+85.3%",
       "mom_good": true,
-      "dist_high": "-57.2%",
+      "dist_high": "-58.4%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -961,9 +939,9 @@
       "ticker": "562590.SS",
       "name": "半导体设备ETF",
       "link": "t/562590_SS.html",
-      "price": "0.81",
+      "price": "0.80",
       "price_unit": "",
-      "chg": "-1.6%",
+      "chg": "-1.2%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -971,11 +949,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+29.3%",
+      "ytd": "+28.2%",
       "ytd_good": true,
-      "mom": "+29.6%",
+      "mom": "+23.7%",
       "mom_good": true,
-      "dist_high": "-78.1%",
+      "dist_high": "-78.3%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -998,9 +976,9 @@
       "ticker": "^N225",
       "name": "日经225",
       "link": "t/_N225.html",
-      "price": "59,765.96",
+      "price": "61,489.32",
       "price_unit": "",
-      "chg": "+3.0%",
+      "chg": "+0.1%",
       "chg_good": true,
       "tone": "warn",
       "trend": {
@@ -1008,11 +986,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+18.7%",
+      "ytd": "+22.1%",
       "ytd_good": true,
-      "mom": "+18.0%",
+      "mom": "+11.6%",
       "mom_good": true,
-      "dist_high": "-17.4%",
+      "dist_high": "-15.0%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -1028,33 +1006,23 @@
   ],
   "alerts": [
     {
-      "is_risk": false,
-      "icon": "✨",
-      "kind_label": "机会",
-      "ticker": "XLE",
-      "name": "能源",
-      "title": "重新站上200日均线",
-      "detail": "收盘60.05 由下转上收复200日均线59.89，制度或转向进攻",
-      "severity": 9
+      "is_risk": true,
+      "icon": "⚠️",
+      "kind_label": "风险",
+      "ticker": "MU",
+      "name": "美光",
+      "title": "跌破200日均线",
+      "detail": "收盘800.00 由上转下跌破200日均线804.42，最重要的风险信号",
+      "severity": 10
     },
     {
       "is_risk": false,
       "icon": "✨",
       "kind_label": "机会",
-      "ticker": "MSFT",
-      "name": "微软",
+      "ticker": "PDD",
+      "name": "拼多多",
       "title": "重新站上200日均线",
-      "detail": "收盘452.15 由下转上收复200日均线447.95，制度或转向进攻",
-      "severity": 9
-    },
-    {
-      "is_risk": false,
-      "icon": "✨",
-      "kind_label": "机会",
-      "ticker": "TSLA",
-      "name": "特斯拉",
-      "title": "重新站上200日均线",
-      "detail": "收盘393.33 由下转上收复200日均线379.07，制度或转向进攻",
+      "detail": "收盘87.74 由下转上收复200日均线87.67，制度或转向进攻",
       "severity": 9
     },
     {
@@ -1064,17 +1032,7 @@
       "ticker": "NVDA",
       "name": "英伟达",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤40.9%，深度回撤、风险偏高",
-      "severity": 6
-    },
-    {
-      "is_risk": true,
-      "icon": "⚠️",
-      "kind_label": "风险",
-      "ticker": "GOOG",
-      "name": "谷歌",
-      "title": "深度回撤>20%",
-      "detail": "较60日高点回撤20.2%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤40.8%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1084,7 +1042,7 @@
       "ticker": "AMD",
       "name": "AMD",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤21.0%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤22.2%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1094,7 +1052,7 @@
       "ticker": "CLSK",
       "name": "CleanSpark",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤60.6%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤61.7%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1104,7 +1062,7 @@
       "ticker": "MU",
       "name": "美光",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤26.5%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤27.1%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1114,7 +1072,7 @@
       "ticker": "1810.HK",
       "name": "小米集团",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤22.6%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤21.0%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1124,7 +1082,7 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤36.5%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤34.7%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1134,7 +1092,7 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤32.9%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤34.0%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1144,7 +1102,17 @@
       "ticker": "562590.SS",
       "name": "半导体设备ETF",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤21.5%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤21.7%，深度回撤、风险偏高",
+      "severity": 6
+    },
+    {
+      "is_risk": false,
+      "icon": "✨",
+      "kind_label": "机会",
+      "ticker": "QQQ",
+      "name": "纳指100",
+      "title": "多资产切换 Risk-On（股↑债↓金↓）",
+      "detail": "QQQ在50日均线上方而长债TLT、黄金GLD同步走弱，市场风险偏好回升",
       "severity": 6
     },
     {
@@ -1154,7 +1122,7 @@
       "ticker": "SPY",
       "name": "标普500",
       "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.019 > 近一年均值0.009×1.5，不确定性上升，仓位应收敛",
+      "detail": "20日波动率0.017 > 近一年均值0.009×1.5，不确定性上升，仓位应收敛",
       "severity": 5
     },
     {
@@ -1164,7 +1132,7 @@
       "ticker": "QQQ",
       "name": "纳指100",
       "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.028 > 近一年均值0.014×1.5，不确定性上升，仓位应收敛",
+      "detail": "20日波动率0.024 > 近一年均值0.014×1.5，不确定性上升，仓位应收敛",
       "severity": 5
     },
     {
@@ -1174,7 +1142,7 @@
       "ticker": "DIA",
       "name": "道指",
       "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.014 > 近一年均值0.009×1.5，不确定性上升，仓位应收敛",
+      "detail": "20日波动率0.013 > 近一年均值0.009×1.5，不确定性上升，仓位应收敛",
       "severity": 5
     },
     {
@@ -1184,27 +1152,17 @@
       "ticker": "XLK",
       "name": "科技",
       "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.036 > 近一年均值0.018×1.5，不确定性上升，仓位应收敛",
+      "detail": "20日波动率0.032 > 近一年均值0.019×1.5，不确定性上升，仓位应收敛",
       "severity": 5
     },
     {
       "is_risk": true,
       "icon": "⚠️",
       "kind_label": "风险",
-      "ticker": "XLI",
-      "name": "工业",
+      "ticker": "UUP",
+      "name": "美元",
       "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.018 > 近一年均值0.012×1.5，不确定性上升，仓位应收敛",
-      "severity": 5
-    },
-    {
-      "is_risk": true,
-      "icon": "⚠️",
-      "kind_label": "风险",
-      "ticker": "XLC",
-      "name": "通信",
-      "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.017 > 近一年均值0.011×1.5，不确定性上升，仓位应收敛",
+      "detail": "20日波动率0.008 > 近一年均值0.003×1.5，不确定性上升，仓位应收敛",
       "severity": 5
     },
     {
@@ -1214,27 +1172,7 @@
       "ticker": "NVDA",
       "name": "英伟达",
       "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.091 > 近一年均值0.028×1.5，不确定性上升，仓位应收敛",
-      "severity": 5
-    },
-    {
-      "is_risk": true,
-      "icon": "⚠️",
-      "kind_label": "风险",
-      "ticker": "TSLA",
-      "name": "特斯拉",
-      "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.047 > 近一年均值0.029×1.5，不确定性上升，仓位应收敛",
-      "severity": 5
-    },
-    {
-      "is_risk": true,
-      "icon": "⚠️",
-      "kind_label": "风险",
-      "ticker": "MU",
-      "name": "美光",
-      "title": "波动率突破近一年上沿",
-      "detail": "20日波动率0.081 > 近一年均值0.053×1.5，不确定性上升，仓位应收敛",
+      "detail": "20日波动率0.084 > 近一年均值0.029×1.5，不确定性上升，仓位应收敛",
       "severity": 5
     }
   ]
