@@ -2,7 +2,7 @@
   "date": "2026-12-28",
   "prev_date": "2026-12-24",
   "source": "yfinance（Yahoo）；黄金按 USD/CNY 换算为人民币/克",
-  "generated_at": "2026-12-29 03:50 UTC",
+  "generated_at": "2026-12-30 02:00 UTC",
   "regime": {
     "light": "🟢",
     "label": "进攻区 Risk-On",
@@ -40,13 +40,13 @@
       "vix": "14.2"
     },
     {
-      "date": "2026-09-04",
+      "date": "2026-09-08",
       "regime_label": "进攻区 Risk-On",
       "regime_light": "🟢",
       "T": "77",
       "R": "0",
       "breadth": "72.7%",
-      "vix": "15.3"
+      "vix": "15.7"
     }
   ],
   "explain": {
@@ -64,7 +64,7 @@
     ]
   },
   "breadth_pct": "72.7%",
-  "vix": "15.4",
+  "vix": "15.6",
   "risk_legend": "风险档位：🟢 R≤30 · 🟡 30–60 · 🔴 R≥60，以档位与触发条目为准",
   "markets": [
     {
@@ -427,9 +427,9 @@
       "ticker": "GC=F",
       "name": "黄金",
       "link": "t/GC_F.html",
-      "price": "779.94",
+      "price": "768.21",
       "price_unit": "元/克",
-      "chg": "-0.8%",
+      "chg": "-1.1%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -437,11 +437,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-20.1%",
+      "ytd": "-21.3%",
       "ytd_good": false,
-      "mom": "-25.5%",
+      "mom": "-24.2%",
       "mom_good": false,
-      "dist_high": "-34.4%",
+      "dist_high": "-35.4%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -779,21 +779,21 @@
       "ticker": "1810.HK",
       "name": "小米集团",
       "link": "t/1810_HK.html",
-      "price": "24.30",
+      "price": "23.84",
       "price_unit": "",
-      "chg": "+1.5%",
-      "chg_good": true,
+      "chg": "-0.6%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-38.0%",
+      "ytd": "-39.2%",
       "ytd_good": false,
-      "mom": "-30.8%",
+      "mom": "-34.1%",
       "mom_good": false,
-      "dist_high": "-40.1%",
+      "dist_high": "-40.8%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -816,9 +816,9 @@
       "ticker": "159605.SZ",
       "name": "159605",
       "link": "t/159605_SZ.html",
-      "price": "0.68",
+      "price": "0.67",
       "price_unit": "",
-      "chg": "-1.4%",
+      "chg": "-0.6%",
       "chg_good": false,
       "tone": "bad",
       "trend": {
@@ -826,11 +826,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "-37.0%",
+      "ytd": "-37.7%",
       "ytd_good": false,
-      "mom": "-39.8%",
+      "mom": "-38.3%",
       "mom_good": false,
-      "dist_high": "-40.4%",
+      "dist_high": "-41.0%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -847,21 +847,21 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "link": "t/005930_KS.html",
-      "price": "180,600.00",
+      "price": "176,400.00",
       "price_unit": "",
-      "chg": "+1.1%",
-      "chg_good": true,
+      "chg": "-2.6%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+53.7%",
+      "ytd": "+50.1%",
       "ytd_good": true,
-      "mom": "+78.7%",
+      "mom": "+82.2%",
       "mom_good": true,
-      "dist_high": "-49.3%",
+      "dist_high": "-50.4%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -884,21 +884,21 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "link": "t/000660_KS.html",
-      "price": "1,170,000.00",
+      "price": "1,123,000.00",
       "price_unit": "",
-      "chg": "+3.2%",
-      "chg_good": true,
+      "chg": "-2.9%",
+      "chg_good": false,
       "tone": "bad",
       "trend": {
         "label": "空头破位",
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+83.6%",
+      "ytd": "+76.2%",
       "ytd_good": true,
-      "mom": "+114.0%",
+      "mom": "+129.4%",
       "mom_good": true,
-      "dist_high": "-59.1%",
+      "dist_high": "-60.8%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -921,9 +921,9 @@
       "ticker": "562590.SS",
       "name": "半导体设备ETF",
       "link": "t/562590_SS.html",
-      "price": "0.72",
+      "price": "0.71",
       "price_unit": "",
-      "chg": "+1.4%",
+      "chg": "+0.4%",
       "chg_good": true,
       "tone": "bad",
       "trend": {
@@ -931,11 +931,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+15.6%",
+      "ytd": "+14.0%",
       "ytd_good": true,
-      "mom": "+15.5%",
+      "mom": "+27.7%",
       "mom_good": true,
-      "dist_high": "-80.4%",
+      "dist_high": "-80.7%",
       "risk": {
         "label": "高风险",
         "icon": "🔴",
@@ -958,9 +958,9 @@
       "ticker": "^N225",
       "name": "日经225",
       "link": "t/_N225.html",
-      "price": "60,520.89",
+      "price": "61,068.30",
       "price_unit": "",
-      "chg": "+1.0%",
+      "chg": "+1.9%",
       "chg_good": true,
       "tone": "warn",
       "trend": {
@@ -968,11 +968,11 @@
         "icon": "▼",
         "cls": "tag-bad"
       },
-      "ytd": "+20.2%",
+      "ytd": "+21.3%",
       "ytd_good": true,
       "mom": "+19.7%",
       "mom_good": true,
-      "dist_high": "-16.4%",
+      "dist_high": "-15.6%",
       "risk": {
         "label": "中风险",
         "icon": "🟡",
@@ -1034,7 +1034,7 @@
       "ticker": "1810.HK",
       "name": "小米集团",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤22.4%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤23.8%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1044,7 +1044,7 @@
       "ticker": "005930.KS",
       "name": "三星电子",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤34.6%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤35.1%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1054,7 +1054,7 @@
       "ticker": "000660.KS",
       "name": "SK海力士",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤35.2%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤35.4%，深度回撤、风险偏高",
       "severity": 6
     },
     {
@@ -1064,7 +1064,7 @@
       "ticker": "562590.SS",
       "name": "半导体设备ETF",
       "title": "深度回撤>20%",
-      "detail": "较60日高点回撤23.6%，深度回撤、风险偏高",
+      "detail": "较60日高点回撤22.4%，深度回撤、风险偏高",
       "severity": 6
     },
     {
